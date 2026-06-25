@@ -1,0 +1,4 @@
+interface:
+  display_name: "商品图片扩展与场景生成"
+  short_description: "使用 PicPilot 扩展商品图片画布并生成匹配的营销场景"
+  default_prompt: "Use $product-image-expansion-scene-generation to plan and review a product-image outpainting and scene-generation task."
